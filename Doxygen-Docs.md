@@ -1,0 +1,1 @@
+Find the complete **Doxygen** source code documentation [here](https://infineon.github.io/hall-switch/).
