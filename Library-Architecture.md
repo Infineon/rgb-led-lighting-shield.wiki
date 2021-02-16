@@ -33,8 +33,7 @@ and the PAL are found in these sources.
 These code sources can be found under *"src/corelib"*. 
 
 The core lib API provides access to all *RGB LED Lighting Shield*  functionalities given the 
-instances to the required PAL instances. Find more information in the [Hall Switch API](Hall-Switch-API) and
-[Hall Speed API](Hall-Speed-API) sections. 
+instances to the required PAL instances. Find more information in the [RGB LED Lighting Shield API](RGB-Shield-API) section. 
 
 ## Platform Abstraction Layer (PAL) Interface
 
@@ -45,19 +44,19 @@ framework-platform implementation.
 The simple *RGB LED Lighting Shield* specifies in its PAL modules just a *I2C Class*. 
 Its implementation is located in the *"src/pal"* folder.
 
-The PAL interfaces functions, behavior description and implementation details, can be 
+The PAL interface functions, behavior description and implementation details, can be 
 found in the [PAL Interface](PAL-Interface) section.
 
 ## Framework PAL
 
-The PAL interfaces is defined for each embedded software framework through its low level peripheral 
+The PAL interfaces are defined for each embedded software framework through its low level peripheral 
 drivers and operating system resources APIs. The **I2C** interface abstract class is
 inherited and defined in this layer. 
 
 The *"src/framework/sample_fmwk/pal"* folder contains the pal implementation for the particular framework.
 
 Find more information about the supported software development frameworks in the [Software Frameworks](Software-Frameworks) section.
-
+<!-- //TODO: Check if this is needed  -->
 ## Framework API Wrapper
 
 The idea behind this layer is to adapt the library in order to comply with the programming conventions
@@ -67,14 +66,14 @@ Operating system libraries, low level driver of hardware peripherals (digital in
 conversion, etc.) or other middleware resources are implemented for each development framework 
 following certain patterns for functions, parameters, and primitive types. 
 
-At these level, certain platform functionalities required by *Hall Switch* can be already defined and adapted 
+At these level, certain platform functionalities required by *RGB LED Lighting Shield* can be already defined and adapted 
 to the API available resources: functions prototypes, framework core libraries, low level driver HAL, 
 programming patterns, and even framework feel and look aspects.
 
 The frameworks wrapper API files are located in the *"src/framework/sample_fmwk/wrapper"* folders.
 
 Find more information about each software development frameworks API in the [Software Frameworks](Software-Frameworks) section.
-
+<!-- //TODO: Check if this is needed  -->
 <!-- ### Predefined Hardware Platforms
 
 Given a particular hardware platform and development software framework, most of the resources and its

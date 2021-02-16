@@ -42,7 +42,7 @@ Micro-USB to USB-A cable |
 2. **Install the library**. In the Arduino IDE, go to the menu *Sketch > Include library > Library Manager*. Type **led-dali-kit** and install the library.
 
     <img src="img/ard-library-manager.png" width="500">
-
+<!-- TODO: Bild ändern zur RGB-Shield-Library -->
 
 #### Hardware Setup
 
@@ -50,9 +50,9 @@ The RGB LED Lighting Shield just need to be stacked on the Arduino Uno microcont
 
 Arduino Uno | XMC1100 Boot Kit  | XMC4700 Relax Kit     |
 ---         | ---               | ---                   |
-<img src="img/tle4964-xmc2go-small.jpg" width="250"> | <img src="img/tle4964-xmc2go-small.jpg" width="250"> | <img src="img/tle4964-xmc2go-small.jpg" width="250"> |
+<img src="img/Shield_Uno.png" width="250"> | <img src="img/Shield_Bootkit.png" width="250"> | <img src="img/Shield_Relaxkit.png" width="250"> |
 
-Then, simply connect it to the computer with the USB cable. 
+Then simply connect it to your computer with a USB cable. 
 
 #### Ready To Go!
 
@@ -66,14 +66,13 @@ Then we simply need to install the library to use it in your project:
 
 **2. Include it in your sketch**
 
-With the library installed in the Arduino IDE, you can include it from the menu *Sketch > Include Library > led-dali-kit*. The header ``` #include <led-dali-kit-ino.h> ``` will be added to your sketch. You can also open and test one of the examples provided in  *File > Examples > RGB LED Lighting Shield*
+With the library installed in the Arduino IDE, you can include it from the menu *Sketch > Include Library > rgb-led-lighting-shield*. The header ``` #include <rgb-led-lightings-shield-ino.h> ``` will be added to your sketch. You can also open and test one of the examples provided in  *File > Examples > RGB LED Lighting Shield*
 
 Open one of the examples: *File > Examples > RGB LED Lighting Shield > Change_Color_Single_Channel*. 
 
 After selecting the board (*Tools > Board > Arduino Uno*), and the proper COM port ( *Tools > Port*), the example sketch can be verified <img src="img/ard-verify-button.png" width="17"> and uploaded to the target <img src="img/ard-upload-button.png" width="17">. 
 
 Finally, we can check the monitor output <img src="img/ard-serial-button.png" width="17">. Do not forget to select the proper baudrate (9600 in this case). Now you can press *ENTER* to navigate through the different actions in this test sketch. The serial monitor will always tell what happens at the moment and you always have to actively navigate to the next action with *ENTER*.
+There are also some sketches which only require to press *ENTER* at the end to restart the sketch (see below).
 
-<img src="img/ard-monitor-example.gif" height="230px"> <img src="img/magnetled.gif" height="230px">
-
-<!-- TODO: Change the pictures and GIF's to the RBG-Shield with LED-Stripe -->
+<img src="img/serial_output.gif" height="230px">

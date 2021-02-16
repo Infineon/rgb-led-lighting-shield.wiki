@@ -8,20 +8,18 @@ With the project created, now the library and its dependencies can be configured
 
 In the *environment* section, the platform, board, and framework are specified. PlatformIO will take care of downloading and installing all dependencies.
 
-In the following example, we use the XMC 2Go Evaluation Kit (only available for Arduino):
+In the following example, we use the XMC1100Bootkit Evaluation Kit (only available for Arduino):
 
 ```
-[env:xmc1100_xmc2go]
+[env:xmc1100_boot_kit]
 platform = infineonxmc
-board = xmc1100_xmc2go
+board = xmc1100_boot_kit
 framework = arduino
 
 lib_deps =
 # Using a library name
-hall-switch
+RGB-LED-Lighting-Shield
     
 # Using the repository URL
-    https://github.com/Infineon/hall-switch.git#master
+    https://github.com/Infineon/rgb-led-lighting-shield#master
 ```
-<!-- TODO: Change the Platform to Arduino or one of the XMC-Boot/Relax
-Also Change the github-link. -->

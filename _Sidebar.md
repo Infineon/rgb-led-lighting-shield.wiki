@@ -8,7 +8,7 @@
  > <a href="Preprocessor-Configuration">Preprocessor Configuration</a><br>
  > <a href="Doxygen-Docs">Doxygen Docs</a><br>
 
-**4. Software Frameworks**<br>
+**3. Software Frameworks**<br>
  > **Arduino**<br>
     - <a href="Ino-Getting-Started">Getting Started</a><br>
     - <a href="Ino-Library-Installation">Lib Installation</a><br>

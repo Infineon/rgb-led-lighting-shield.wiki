@@ -9,6 +9,6 @@ Through defines configuration the different modules of the library are condition
 
 The configuration folder includes 3 files:
 
-* *led-dali-kit-conf-opts.hpp*. All the library configuration macro define options.
-* *led-dali-kit-conf.hpp*. This is the actual configuration file. 
-* *led-dali-kit-conf-dfl.hpp*. This is the default configuration. This file is included (```#include```) in *led-dali-kit-conf.hpp*. If any optional parameter is not defined, then the default value will be set in this file. If any user selectable mandatory configuration is not set, an error will be thrown during compilation, requesting the definition of such parameter.
+* *rgb-led-lighting-shield-conf-opts.hpp*. All the library configuration macro define options.
+* *rgb-led-lighting-shield-conf.hpp*. This is the actual configuration file. 
+* *rgb-led-lighting-shield-conf-dfl.hpp*. This is the default configuration. This file is included (```#include```) in *rgb-led-lighting-shield-conf.hpp*. If any optional parameter is not defined, then the default value will be set in this file. If any user selectable mandatory configuration is not set, an error will be thrown during compilation, requesting the definition of such parameter.
