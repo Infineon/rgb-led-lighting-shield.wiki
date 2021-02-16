@@ -19,4 +19,5 @@ List of RGB LED Lighting Shield public API functions:
 * setColor( )
 
 Find the complete documentation for each function and the rest of the library code structures in the RGB LED Lighting Shield API Doxygen docs section.
+<!-- TODO: Link to the doxygen-html -->
 

@@ -13,14 +13,12 @@ Library name: ```RGB-LED-Lighting-Shield```
 
 ### Arduino IDE Manual Installation
 
-Download the desired .zip library version from the repository [releases](https://github.com/Infineon/hall-switch/releases) section.
+Download the desired .zip library version from the repository [releases](https://github.com/Infineon/rgb-led-lighting-shield/releases) section.
  
 :warning: As a general recommendation, downloading directly from the master branch should be avoided. Even if it should not, it could contain incomplete or faulty code.
 
-<img src="img/gh-master-zip.png" width=200>
+<img src="img/github_link.png" width=250>
 
 ### PlatformIO
 
 Refer to the PlatformIO wiki [section](PlatformIO) and the official [website](https://docs.platformio.org/en/latest/librarymanager/quickstart.html).
-
-<!-- TODO:Change picture to the right repository -->
