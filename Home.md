@@ -30,16 +30,8 @@ The BCCU enables extreme low-cost but high quality LED lighting solutions, with 
         <td>Library architecture, general API and usage information</td>
     </tr>
     <tr>
-        <td>3. Hardware Platforms</td>
-        <td>List of supported hardware platforms</td>
-    </tr>
-    <tr>
-        <td>4. Software Frameworks</td>
+        <td>3. Software Frameworks</td>
         <td>List of supported embedded software frameworks and specific APIs</td>
-    </tr>
-    <tr>
-        <td>Related Links</td>
-        <td>Useful links related to this repository</td>
     </tr>
 </table>
 
