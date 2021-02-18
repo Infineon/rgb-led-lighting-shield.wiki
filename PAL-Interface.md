@@ -15,7 +15,4 @@ The PAL interface is implemented as C++ pure virtual classes.
 * write( )      
 * writeDMX( )
 
-Find the complete specification for each function of the I2C PAL interface in the [PAL Interface]() Doxygen docs section.
-
-<!-- TODO: Change link to the repository -->
-
+Find the complete specification for each function of the I2C PAL interface in the [PAL Interface](https://infineon.github.io/rgb-led-lighting-shield/doxygen/html/classrgb_shield_1_1_i2_c_p_a_l.html) Doxygen docs section.

@@ -41,8 +41,7 @@ Micro-USB to USB-A cable |
 
 2. **Install the library**. In the Arduino IDE, go to the menu *Sketch > Include library > Library Manager*. Type **led-dali-kit** and install the library.
 
-    <img src="img/ard-library-manager.png" width="500">
-<!-- TODO: Bild ändern zur RGB-Shield-Library -->
+    <img src="img/arduino-lib-manager.png" width="500">
 
 #### Hardware Setup
 

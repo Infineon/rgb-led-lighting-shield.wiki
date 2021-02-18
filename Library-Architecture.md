@@ -55,8 +55,7 @@ inherited and defined in this layer.
 
 The *"src/framework/sample_fmwk/pal"* folder contains the pal implementation for the particular framework.
 
-Find more information about the supported software development frameworks in the [Software Frameworks](Software-Frameworks) section.
-<!-- //TODO: Check if this is needed  -->
+<!-- Find more information about the supported software development frameworks in the [Software Frameworks](Software-Frameworks) section. -->
 ## Framework API Wrapper
 
 The idea behind this layer is to adapt the library in order to comply with the programming conventions
@@ -73,7 +72,7 @@ programming patterns, and even framework feel and look aspects.
 The frameworks wrapper API files are located in the *"src/framework/sample_fmwk/wrapper"* folders.
 
 Find more information about each software development frameworks API in the [Software Frameworks](Software-Frameworks) section.
-<!-- //TODO: Check if this is needed  -->
+
 <!-- ### Predefined Hardware Platforms
 
 Given a particular hardware platform and development software framework, most of the resources and its
