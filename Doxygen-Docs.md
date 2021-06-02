@@ -1,1 +1,1 @@
-Find the complete **Doxygen** source code documentation [here](https://infineon.github.io/rgb-led-lighting-shield/doxygen/html/index.html).
+Find the complete **Doxygen** source code documentation [here](https://infineon.github.io/rgb-led-lighting-shield/index.html).
